@@ -6,8 +6,8 @@
   ],
   "counts": {
     "previous": 1759,
-    "next": 1759,
-    "changeRate": 0
+    "next": 1760,
+    "changeRate": 0.0005685048322910744
   },
-  "snapshotHash": "2062d398bfe43d7928fc2fcce51ff052ec2303f8c0bc9c8320a784aa4698442a"
+  "snapshotHash": "23eb96fc32670db3e614f124b13366ab372a21830f04b7d9d3de3d08e0661654"
 }
